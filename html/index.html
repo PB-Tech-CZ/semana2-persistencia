@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minhas Tarefas</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- TELA 1: Lista de Tarefas -->
+  <div id="tela-lista" class="tela">
+    <header>
+      <h1>Minhas Tarefas</h1>
+    </header>
+
+    <ul id="lista-tarefas">
+      <!-- TODO: as tarefas salvas no LocalStorage devem ser renderizadas aqui via JS -->
+    </ul>
+
+    <button id="btn-nova-tarefa" class="btn-flutuante">+</button>
+  </div>
+
+  <!-- TELA 2: Nova Tarefa -->
+  <div id="tela-nova" class="tela escondida">
+    <header>
+      <h1>Adicionar Tarefa</h1>
+    </header>
+
+    <input type="text" id="input-tarefa" placeholder="Digite sua tarefa aqui...">
+
+    <button id="btn-salvar" class="btn-principal">Salvar</button>
+    <button id="btn-cancelar" class="btn-secundario">Cancelar</button>
+  </div>
+
+  <!-- TELA 4: Modal de Confirmação -->
+  <div id="modal-exclusao" class="modal escondida">
+    <div class="modal-conteudo">
+      <p>Tem certeza que deseja apagar esta tarefa?</p>
+      <button id="btn-confirmar-exclusao" class="btn-principal">Sim</button>
+      <button id="btn-cancelar-exclusao" class="btn-secundario">Não</button>
+    </div>
+  </div>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>
